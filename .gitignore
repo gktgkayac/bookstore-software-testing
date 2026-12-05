@@ -1,6 +1,24 @@
+# Python cache
 __pycache__/
+*.pyc
+
+# Pytest cache
 .pytest_cache/
+
+# Coverage reports
 .coverage
 coverage.xml
 htmlcov/
+
+# Virtual environments
 .venv/
+venv/
+
+# Generated experiment results
+mutation_testing/results/
+flaky_testing/results/
+
+# Environment and system files
+.env
+.DS_Store
+Thumbs.db
